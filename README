@@ -1,0 +1,36 @@
+How to build:
+
+< Kernel > 
+1. Unzip SPH-P100_Kernel.tar.
+    (  You can find SPH-P100_Kernel.tar in the same directory with this README.txt . )
+
+2. Refer another "README.txt" in the tar file to build the kernel source code.
+
+
+< Platform >
+* NOTICE * 
+Galaxy Tab is launched in many countries, including Europe and North Amarica.
+S/W is almost the same but there are some differences between the European version(GT-P1000) and the US Sprint version(SPH-P100).
+The open source codes to be open here are only the differences.
+ 
+1. Get Android open source code:
+    : version info - Android froyo 2.2 (android-cts-2.2_r2)
+    ( Download site : http://source.android.com )
+
+2. Get GT-P1000 open source code
+    : GT-P1000_OpenSource.zip
+     ( Download site : http://opensource.samsung.com )
+
+    Unzip it, then you will see the file GT-P1000_Platform.tar.bz2 which includes the platform source code.
+
+3. Overwrite GT-P1000 Platform OpenSource to the Android open source.
+
+4. Get SPH-P100 open source code:
+   : SPH-P100_OpenSource.zip
+    ( Download site : http://opensource.samsung.com ,  version info : DJ14    )
+
+5. Overwrite SPH-P100_Platform_DJ14 OpenSource to the Android + GT-P1000(European) Platform open source code.
+
+6. Overwrite the Platform source code that comes from the Sprint version(SPH-P100_Platform_DJ30).
+
+7. Do "make"
